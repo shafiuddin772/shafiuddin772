@@ -39,11 +39,8 @@
 
 ### ☁️ Microservices & APIs
 
-**Spring Cloud • Eureka • OpenFeign • RabbitMQ • Keycloak • JWT • OAuth2 • WebSockets**
+**Spring Cloud • Eureka • JWT • OAuth2 **
 
-### 💳 Payments & Cloud
-
-**Stripe • Razorpay • Cloudinary • JavaMail API**
 
 ### 🧰 Developer Tools
 
@@ -67,11 +64,7 @@
 
 * Developed a full-stack salon booking platform using **Spring Boot, React, and Microservices architecture**.
 * Implemented **API Gateway and Eureka Service Discovery**.
-* Built secure authentication and role-based authorization using **Keycloak, OAuth2, and JWT**.
 * Developed microservices for **salons, services, appointments, users, payments, and reviews**.
-* Implemented asynchronous communication using **RabbitMQ** and service-to-service communication using **OpenFeign**.
-* Integrated **Stripe and Razorpay** for online payments.
-* Implemented **WebSockets** for real-time booking notifications and updates.
 * Containerized the application using **Docker and Docker Compose**.
 
 ### 🏋️ Fitness Tracker
@@ -79,7 +72,6 @@
 **Java • Spring Boot • Spring Security • JWT • Spring Data JPA • MySQL • REST APIs**
 
 * Developed a RESTful fitness tracking application for **workout and user management**.
-* Implemented **JWT authentication and role-based authorization** using Spring Security.
 * Designed database entities using **Spring Data JPA and MySQL**.
 * Applied **DTO pattern, validation, and global exception handling**.
 * Built secure and maintainable REST APIs.
